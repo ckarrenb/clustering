@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: ami-clustering
+Version: 0.1.0
+Summary: AMI Data Analysis – time-series clustering of single-family residential water use
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Requires-Dist: matplotlib>=3.7
+Requires-Dist: plotly>=5.14
+Requires-Dist: tslearn>=0.6
+Requires-Dist: scikit-learn>=1.3
+Requires-Dist: dash>=2.11
+Requires-Dist: linearmodels>=5.3
+Requires-Dist: statsmodels>=0.14
+Provides-Extra: dev
+Requires-Dist: pytest>=7; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
